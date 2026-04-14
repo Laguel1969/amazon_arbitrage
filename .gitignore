@@ -1,0 +1,13 @@
+# Environment variables (sensitive data)
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
